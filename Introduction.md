@@ -37,9 +37,13 @@ CSS Animation과 Scene의 차이점은 CSS는 keyframe을 %로 관리하는 방�
     0% {left: 10px;}
     100% {left: 50px;}
 }
+@-webkit-keyframes keyframe {/* ... */}
+@-webkit-keyframes keyframe2 {/* ... */}
 .target {
     animation-name: keyframe;
     animation-duration: 4s;
+    -webkit-animation-name: keyframe;
+    -webkit-animation-duration: 4s;
 }
 .target2 {
     animation-name: keyframe2;
