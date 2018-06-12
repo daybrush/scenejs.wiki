@@ -60,15 +60,12 @@ new Scene({
 ```
 규모가 커지면 커질수록 CSS는 관리하기 힘들어질 것이다. 하지만 Scene.js는 규모가 큰 CSS 애니메이션을 관리하기 위해 만들어진 라이브러리이다. 관리하기 쉽고 불필요한 코드를 줄일 수 있고 동시 제어가 가능하다.
 
-* Scene: 다수의 아이템을 관리하고 동시 제어할 수 있다.
-* Scene.SceneItem: 한 아이템을 관리하고 제어할 수 있다.
 
 ## properties 설정 방법
-```js
-const item = new Scene.SceneItem();
-```
+property는 2가지 형태로 설정할 수 있다. object 또는 text를 통해 편한 방법으로 값을 입력할 수 있다.
 * object형
 ```js
+const item = new Scene.SceneItem();
 item.set(0, {
     opacity: 1,
     left: "40px",
@@ -84,6 +81,7 @@ item.set({
 ```
 * text형
 ```js
+const item = new Scene.SceneItem();
 item.set(0, "opacity: 1; left: 40px; transform: translate(10px, 10px)");
 item.set({
     0: "opacity: 1; left: 40px; transform: translate(10px, 10px)",
