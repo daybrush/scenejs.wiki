@@ -48,6 +48,8 @@ CSS Animation과 Scene의 차이점은 CSS는 keyframe을 %로 관리하는 방�
 .target2 {
     animation-name: keyframe2;
     animation-duration: 4s;
+    -webkit-animation-name: keyframe2;
+    -webkit-animation-duration: 4s;
 }
 ```
 ## Scene.js
