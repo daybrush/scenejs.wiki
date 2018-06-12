@@ -19,7 +19,7 @@ CSS 애니메이션이면 로딩, 버튼의 색깔, 이동만을 의미할 것�
 ```js
 new Scene.SceneItem({
     0: {opacity: 0},
-    1: {opacity: 1},
+    4: {opacity: 1},
 }).setSelector(".target").play();
 ```
 
