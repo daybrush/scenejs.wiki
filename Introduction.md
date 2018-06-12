@@ -23,4 +23,39 @@ new Scene.SceneItem({
 }).setSelector(".target").play();
 ```
 
+CSS Animation과 Scene의 차이점은 CSS는 keyframe을 %로 관리하는 방면에 scene은 초(s)단위로 관리한다. 
+이번엔 다중 애니메이션 적용의 예를 보자.
 
+## CSS
+```css
+@keyframes keyframe {
+    0% {opacity: 0;}
+    100% {opacity: 1;}
+}
+@keyframes keyframe2 {
+    0% {left: 10px;}
+    100% {left: 50px;}
+}
+.target {
+    animation-name: keyframe;
+    animation-duration: 4s;
+}
+.target2 {
+    animation-name: keyframe2;
+    animation-duration: 4s;
+}
+```
+## Scene.js
+```js
+new Scene({
+    ".target": {
+        0: {opacity: 0},
+        4: {opacity: 1},
+    },
+    ".target2": {
+        0: {left: "0px"},
+        4: {left: "50px"},
+    },
+}, {selector: true}).play();
+```
+규모가 커지면 커질수록 CSS는 관리하기 힘들어질 것이다. 하지만 Scene.js는 규모가 큰 CSS 애니메이션을 관리하기 위해 만들어진 라이브러리이다. 관리하기 쉽고 불필요한 코드를 줄일 수 있고 동시 제어가 가능하다.
