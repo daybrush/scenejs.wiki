@@ -20,7 +20,7 @@ CSS 애니메이션이면 로딩, 버튼의 색깔, 이동만을 의미할 것�
 new Scene.SceneItem({
     0: {opacity: 0},
     4: {opacity: 1},
-}).setSelector(".target").play();
+}, {selector: ".target"}).play();
 ```
 
 CSS Animation과 Scene의 차이점은 CSS는 keyframe을 %로 관리하는 방면에 scene은 초(s)단위로 관리한다. 
