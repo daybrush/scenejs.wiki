@@ -70,6 +70,7 @@ The larger the scale, the more difficult it will be to manage CSS. The cost of c
 ### Play Javascript
 * The advantage of JS Animation is that you can fine tune the time.
 ```js
+item.setTime(5);
 item.play();
 ```
 ### Play CSS
