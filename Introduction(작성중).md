@@ -79,7 +79,7 @@ item.play();
 ```js
 item.playCSS();
 ```
-### 중지 / 정지
+### Pause / Stop
 ```js
 // pause
 item.pause(); 
@@ -92,9 +92,9 @@ item.play(); //playCSS();
 ```
 
 
-## properties 설정 방법
-property는 3가지 형태로 설정할 수 있다. normal, object 또는 text를 통해 편한 방법으로 값을 입력할 수 있다.
-* normal
+## How to set properties
+The property can be set in three types. You can enter values in a convenient way through normal, object or text type.
+* normal type
 ```js
 const item = new Scene.SceneItem();
 
@@ -104,7 +104,7 @@ item.set(0, "left", "40px");
 item.set(0, "transform", "translate", "10px, 10px");
 item.set(0, "transform", "translate(10px, 10px)");
 ```
-* object형
+* object type
 ```js
 const item = new Scene.SceneItem();
 item.set(0, {
@@ -120,7 +120,7 @@ item.set({
     },
 });
 ```
-* text형
+* text type
 ```js
 const item = new Scene.SceneItem();
 item.set(0, "opacity: 1; left: 40px; transform: translate(10px, 10px)");
