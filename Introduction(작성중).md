@@ -23,8 +23,7 @@ new Scene.SceneItem({
 }, {selector: ".target"}).play();
 ```
 
-CSS Animation과 Scene의 차이점은 CSS는 keyframe을 %로 관리하는 방면에 scene은 초(s)단위로 관리한다. 
-이번엔 다중 애니메이션 적용의 예를 보자.
+The difference between CSS Animation and Scene is that CSS manages the keyframe in "%" and the scene in seconds(s). Here is an example of applying multiple animations.
 
 ## CSS
 ```css
@@ -64,17 +63,17 @@ new Scene({
     },
 }, {selector: true}).play();
 ```
-규모가 커지면 커질수록 CSS는 관리하기 힘들어질 것이다. 또한 크로스브라우징의 비용도 엄청난 영향을 끼칠 것이다. 하지만 Scene.js는 규모가 큰 CSS 애니메이션을 관리하기 쉽고 크로스브라우징 코드를 짤 필요도 없고 불필요한 코드를 줄일 수 있고 애니메이션 동시 제어가 가능하다.
+The larger the scale, the more difficult it will be to manage CSS. The cost of cross-browsing will also have a tremendous impact. However, Scene.js is easy to manage CSS animations and don't require cross-browsing code, and can simultaneous animation control.
 
 
-## 2가지 플레이 방법
+## 2 ways to play
 ### Play Javascript
-* JS Animation의 장점인 미세한 시간 조절을 할 수 있다는 점이다.
+* The advantage of JS Animation is that you can fine tune the time.
 ```js
 item.play();
 ```
 ### Play CSS
-* CSS Animation의 장점인 UI Thread와 별개로 작동된다는 점이다.
+* The advantage of CSS Animation is that it works independently of the UI Thread. You can see smoother animation than javascript.
 ```js
 item.playCSS();
 ```
